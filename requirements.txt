@@ -1,0 +1,36 @@
+
+# Backend Framework
+Flask==3.1.2
+Werkzeug>=3.1,<4.0
+
+# Database
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.1.0
+psycopg2-binary==2.9.10
+SQLAlchemy>=2.0,<3.0
+
+# Authentication and Security
+Flask-Login==0.6.3
+Flask-WTF==1.2.2
+Flask-Limiter==3.12
+
+# API and Frontend Integration
+Flask-CORS==5.0.1
+Flask-RESTful==0.3.10
+
+# Environment Configuration
+python-dotenv==1.0.1
+
+# Email and Notifications
+Flask-Mail==0.10.0
+
+# Image Upload and Processing
+Pillow==11.1.0
+
+# Utilities
+requests==2.32.3
+email-validator==2.2.0
+phonenumbers==9.0.45
+
+# Production Server
+gunicorn==23.0.0
